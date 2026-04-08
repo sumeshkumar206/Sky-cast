@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url("https://unpkg.com/leaflet@1.9.4/dist/leaflet.css");
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+/* Custom warning icon pulse animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.1);
+  }
+}
+
+.custom-warning-icon {
+  animation: pulse 2s infinite;
+}
